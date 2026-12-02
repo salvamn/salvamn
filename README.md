@@ -12,6 +12,17 @@
   <img src="https://img.shields.io/badge/🌱%20Aprendiendo%20constantemente-22d3ee?style=flat-square" alt="Aprendiendo constantemente" />
 </p>
 
+<!-- Vista previa de Cleridor: al hacer clic se abre la web -->
+<p align="center">
+  <a href="https://cleridor.cl/">
+    <img src="https://github.com/user-attachments/assets/a7fc2f98-f195-4805-b713-abb562b5ec0c" width="900" alt="Visita el sitio web de Cleridor" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cleridor.cl/"><strong>🌐 Visitar Cleridor →</strong></a>
+</p>
+
 ---
 
 ## 🚀 Sobre mí
@@ -31,6 +42,10 @@
   <b>Cleridor</b><br>
   Fundé Cleridor (aún no formalizada legalmente) con el objetivo de crear soluciones de software de alta calidad. Nos enfocamos en desarrollar herramientas útiles, eficientes y con un diseño cuidado, alejándonos de lo genérico para ofrecer productos que realmente aporten valor.
   <br clear="left"/>
+</p>
+
+<p align="left">
+  <a href="https://cleridor.cl/"><strong>Conoce la web de Cleridor →</strong></a>
 </p>
 
 ---
@@ -136,28 +151,28 @@
 
 ## 🎯 Más allá del código
 
-⚽ **Fútbol y pasión por la U**: Soy un apasionado del fútbol y un hincha fiel del **Club Universidad de Chile** 
-<img src="./u.png" height="25" valign="middle" alt="U de Chile" /> 
-<img src="./liga.png" height="25" valign="middle" alt="Liga" /> 
-<img src="./copaChile.png" height="25" valign="middle" alt="Copa Chile" /> 
-<img src="./CopaSudamericana.png" height="25" valign="middle" alt="Copa Sudamericana" /> 
+⚽ **Fútbol y pasión por la U**: Soy un apasionado del fútbol y un hincha fiel del **Club Universidad de Chile**  
+<img src="./u.png" height="25" valign="middle" alt="U de Chile" />
+<img src="./liga.png" height="25" valign="middle" alt="Liga" />
+<img src="./copaChile.png" height="25" valign="middle" alt="Copa Chile" />
+<img src="./CopaSudamericana.png" height="25" valign="middle" alt="Copa Sudamericana" />
 <img src="./Supercopa_de_Chile.png" height="25" valign="middle" alt="Supercopa" />
 
-🚴 **Tiempo libre**: Cuando no estoy programando, disfruto salir a andar en bicicleta, ver películas o series, y en general, dedicar tiempo a hacer las cosas que me gustan y me hacen bien.
+🚴 **Tiempo libre**: Cuando no estoy programando, disfruto salir a andar en bicicleta, ver películas o series, y en general, dedicar tiempo a las cosas que me gustan y me hacen bien.
 
 ---
+
 ## 📸 Un poco más de mí
 
 <table align="center" border="0">
   <tr>
     <td align="center">
-      <img src="./yo.jpeg" width="250" alt="Salvamn" style="border-radius: 8px;" /><br>
+      <img src="./yo.jpeg" width="250" alt="Salvamn" /><br>
     </td>
     <td align="center">
-      <img src="./unihue.jfif" width="250" alt="Unihue" style="border-radius: 8px;" /><br>
+      <img src="./unihue.jfif" width="250" alt="Unihue" /><br>
     </td>
   </tr>
 </table>
 
 ---
-
