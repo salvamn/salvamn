@@ -7,7 +7,6 @@
 
 <!-- Badges de estado -->
 <p align="center">
-  <img src="https://img.shields.io/badge/🟢%20Disponible%20para%20colaborar-22c55e?style=flat-square" alt="Disponible para colaborar" />
   <img src="https://img.shields.io/badge/💼%20Abierto%20a%20proyectos-8b5cf6?style=flat-square" alt="Abierto a proyectos" />
   <img src="https://img.shields.io/badge/🌱%20Aprendiendo%20constantemente-22d3ee?style=flat-square" alt="Aprendiendo constantemente" />
 </p>
