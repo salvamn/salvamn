@@ -14,7 +14,7 @@
 <!-- Vista previa de Cleridor: al hacer clic se abre la web -->
 <p align="center">
   <a href="https://cleridor.cl/">
-    <img src="https://github.com/user-attachments/assets/a7fc2f98-f195-4805-b713-abb562b5ec0c" width="900" alt="Visita el sitio web de Cleridor" />
+    <img src="https://github.com/user-attachments/assets/5a46fb33-7017-4a39-86eb-9ac8464b1b90" width="900" alt="Visita el sitio web de Cleridor" />
   </a>
 </p>
 
