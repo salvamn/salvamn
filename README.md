@@ -5,12 +5,6 @@
   </a>
 </p>
 
-<!-- Badges de estado -->
-<p align="center">
-  <img src="https://img.shields.io/badge/💼%20Abierto%20a%20proyectos-8b5cf6?style=flat-square" alt="Abierto a proyectos" />
-  <img src="https://img.shields.io/badge/🌱%20Aprendiendo%20constantemente-22d3ee?style=flat-square" alt="Aprendiendo constantemente" />
-</p>
-
 <!-- Vista previa de Cleridor: al hacer clic se abre la web -->
 <p align="center">
   <a href="https://cleridor.cl/">
@@ -27,10 +21,8 @@
 ## 🚀 Sobre mí
 
 - 💻 Desarrollador de software y fundador de **Cleridor**.
-- 🌱 Siempre aprendiendo nuevas tecnologías, frameworks y buenas prácticas.
 - 🎯 Me gusta construir proyectos que resuelvan problemas reales y que sean fáciles de usar.
 - 🧠 Disfruto explorando áreas nuevas, desde el backend hasta el frontend y las apps móviles.
-- 🤝 Abierto a colaborar en proyectos interesantes y a compartir conocimiento.
 
 ---
 
@@ -99,7 +91,6 @@
 ## 🔨 Actualmente trabajando en...
 
 - 👀 Desarrollando el proyecto secreto **Belona**, con lanzamiento previsto para principios de año.
-- 🧪 Practicando con **Flask**, **Django** y **Vue** para ampliar mi stack.
 - 📱 Explorando **Flutter** para el desarrollo de aplicaciones móviles multiplataforma.
 - 🗄️ Profundizando en bases de datos como **MySQL**, **PostgreSQL** y **Supabase**.
 
